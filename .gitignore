@@ -5,3 +5,6 @@ vendor/
 .bundle/
 # Private: plans live in ~/Projects/fg, never in this public repo
 plans/
+
+# Claude Code per-machine settings
+.claude/settings.local.json
