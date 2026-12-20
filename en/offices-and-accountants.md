@@ -29,7 +29,7 @@ description: "Simple made-to-measure tools for accounting firms, law offices, cl
 
 We haven't published a case for an office yet. Two of our projects, in other sectors, solve similar problems:
 
-- **[Tekclean]({{ '/en/' | relative_url }}#trabalho):** company details and activity sector (CAE) are filled in from the tax number (NIF), each opportunity has a clear status, and calls, visits and meetings appear in the phone calendar.
+- **[BLM]({{ '/en/' | relative_url }}#trabalho):** company details and activity sector (CAE) are filled in from the tax number (NIF), each opportunity has a clear status, and calls, visits and meetings appear in the phone calendar.
 - **[Agile Booking]({{ '/en/' | relative_url }}#trabalho):** guests fill in their details online, and each person sees only what they need.
 
 ## Where to start

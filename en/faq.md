@@ -20,7 +20,7 @@ faq:
   - q: "Where do you work?"
     a: "In person in Almada, Seixal, Barreiro, Setúbal, Sesimbra and Lisbon, and remotely anywhere in Portugal. We also receive clients at our office in Charneca da Caparica (Almada), by appointment."
   - q: "Do you have work I can see?"
-    a: "Yes. Agile Booking, a short-term rental management tool, has been in use since 2015. Tekclean, a sales management tool, has been in use since 2020. Both are described in the Work section of the home page."
+    a: "Yes. Agile Booking, a short-term rental management tool, has been in use since 2015. BLM, a sales management tool, has been in use since 2020. Both are described in the Work section of the home page."
   - q: "What if you don't think you can help?"
     a: "We tell you honestly, in the conversation itself, at no cost."
 ---

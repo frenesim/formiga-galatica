@@ -25,7 +25,7 @@ description: "Ferramentas feitas à medida para oficinas, construção e manuten
 
 ## Trabalho nosso que se parece
 
-Ainda não temos publicado um caso de uma oficina ou de uma obra. A **[Tekclean]({{ '/' | relative_url }}#trabalho)**, uma empresa de serviços industriais, usa desde 2020 uma ferramenta nossa para propostas e contratos com os serviços e as máquinas de cada cliente, e para organizar a agenda diária da empresa.
+Ainda não temos publicado um caso de uma oficina ou de uma obra. Uma **[empresa de serviços industriais]({{ '/' | relative_url }}#trabalho)** usa desde 2020 uma ferramenta nossa (o BLM) para propostas e contratos com os serviços e as máquinas de cada cliente, e para organizar a agenda diária da empresa.
 
 ## Por onde começar
 

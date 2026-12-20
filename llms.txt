@@ -37,7 +37,7 @@ Cada página e cada nota tem uma versão em Markdown, sem HTML: acrescente `.md`
 ## Projetos / Portfolio
 
 - Agile Booking (desde 2015): gestão de alojamento local — reservas do Airbnb lidas automaticamente dos emails, calendários sincronizados, dados de hóspedes e comunicação à AIMA, tarefas criadas por IA a partir de mensagens de Telegram. https://agilebooking.fly.dev/
-- Tekclean (desde 2020): gestão comercial à medida para uma empresa de equipamentos de limpeza industrial — dados da empresa a partir do NIF, oportunidades, agenda no calendário, propostas e contratos. Organiza a agenda diária da empresa.
+- BLM (desde 2020): gestão comercial à medida para uma empresa de equipamentos de limpeza industrial — dados da empresa a partir do NIF, oportunidades, agenda no calendário, propostas e contratos. Organiza a agenda diária da empresa.
 - Galáticos: plataforma de torneios de padel. https://galaticos.pt
 
 ## Contacto / Contact

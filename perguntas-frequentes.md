@@ -19,7 +19,7 @@ faq:
   - q: "Onde trabalham?"
     a: "Atendemos presencialmente em Almada, Seixal, Barreiro, Setúbal, Sesimbra e Lisboa, e à distância em todo o país. Também recebemos no nosso escritório em Charneca da Caparica (Almada), por marcação."
   - q: "Têm trabalho que possa ver?"
-    a: "Sim. O Agile Booking, uma ferramenta de gestão de alojamento local, está em uso desde 2015. A Tekclean, uma ferramenta de gestão comercial, está em uso desde 2020. Ambos estão descritos na secção Trabalho feito da página inicial."
+    a: "Sim. O Agile Booking, uma ferramenta de gestão de alojamento local, está em uso desde 2015. O BLM, uma ferramenta de gestão comercial, está em uso desde 2020. Ambos estão descritos na secção Trabalho feito da página inicial."
   - q: "E se acharem que não podem ajudar?"
     a: "Dizemos-lhe com franqueza, na própria conversa, e não há qualquer custo."
 ---

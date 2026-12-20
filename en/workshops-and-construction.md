@@ -26,7 +26,7 @@ description: "Made-to-measure tools for workshops, construction and maintenance 
 
 ## Our work that looks similar
 
-We haven't published a case for a workshop or a construction firm yet. **[Tekclean]({{ '/en/' | relative_url }}#trabalho)**, an industrial services company, has used a tool of ours since 2020 for proposals and contracts with each client's services and machines, and to organise the company's daily schedule.
+We haven't published a case for a workshop or a construction firm yet. An **[industrial services company]({{ '/en/' | relative_url }}#trabalho)** has used a tool of ours (BLM) since 2020 for proposals and contracts with each client's services and machines, and to organise the company's daily schedule.
 
 ## Where to start
 

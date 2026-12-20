@@ -28,7 +28,7 @@ description: "Ferramentas simples, feitas à medida, para escritórios de contab
 
 Ainda não temos publicado um caso de um escritório. Dois projetos nossos, de outros setores, resolvem problemas parecidos:
 
-- **[Tekclean]({{ '/' | relative_url }}#trabalho):** os dados da empresa e o setor de atividade (CAE) preenchem-se a partir do NIF, cada oportunidade tem um estado claro, e chamadas, visitas e reuniões aparecem no calendário do telemóvel.
+- **[BLM]({{ '/' | relative_url }}#trabalho):** os dados da empresa e o setor de atividade (CAE) preenchem-se a partir do NIF, cada oportunidade tem um estado claro, e chamadas, visitas e reuniões aparecem no calendário do telemóvel.
 - **[Agile Booking]({{ '/' | relative_url }}#trabalho):** os hóspedes preenchem os seus dados online, e cada pessoa vê só o que precisa.
 
 ## Por onde começar
